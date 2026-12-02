@@ -25,11 +25,11 @@ join my server it's open for all <br>
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 6 - 12 of [Yuusha-sama, Sakuya mo Otanoshimi deshita ne.](https://anilist.co/manga/186380) (08:40, 01 December 2026)
--   📖 Read chapter 22 - 23 of [Maou no Musumetachi to Maguwaeba Tsuyoku Narerutte Hontou desu ka?](https://anilist.co/manga/140683) (08:15, 01 December 2026)
--   📖 Read chapter 1 - 24 of [The Patron's Daughters](https://anilist.co/manga/173380) (02:42, 01 December 2026)
--   📖 Read chapter 1 of [Absolute Sword Sense](https://anilist.co/manga/151460) (02:15, 01 December 2026)
--   📖 Read chapter 1 - 6 of [Shinigami Musume wa Peropero Shitai](https://anilist.co/manga/125523) (14:33, 30 November 2026)
+-   📖 Read chapter 312 - 318 of [Omniscient Reader](https://anilist.co/manga/119257) (06:39, 02 December 2026)
+-   📖 Read chapter 127 of [Myst, Might, Mayhem](https://anilist.co/manga/175946) (06:30, 02 December 2026)
+-   📖 Read chapter 429 of [Eleceed](https://anilist.co/manga/106929) (06:24, 02 December 2026)
+-   📖 Read chapter 1 - 35 of [The Patron's Daughters](https://anilist.co/manga/173380) (16:32, 01 December 2026)
+-   📖 Read chapter 1 - 5 of [Doctor's Orders](https://anilist.co/manga/212298) (16:31, 01 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 <hr>
